@@ -8,8 +8,9 @@ import streamlit as st
 import random
 import time
 
-# Configuratiost.set_page_config(page_title="Générateur d'Équipes Tyler", page_icon="🎄")
 
+# Configuration de la page
+st.set_page_config(page_title="Générateur d'Équipes Tyler", page_icon="🎄")
 # --- STYLISATION CSS AVANCÉE ---
 st.markdown("""
 <style>
@@ -168,6 +169,7 @@ if st.button('🚀 TAP TAP TAPPPP !'):
 else: 
     # État initial
     st.info("Joyeux Noël !")
+
 
 
 
